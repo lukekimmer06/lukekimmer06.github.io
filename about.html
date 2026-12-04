@@ -7,12 +7,12 @@
     <title>Luke Kimmer | Engineering Portfolio</title>
     <link rel="stylesheet" href="style.css">
 
-    <style>
+        <style>
         .about-container {
             display: flex;
             flex-direction: row;
             justify-content: space-between;
-            align-items: center;
+            align-items: flex-start; /* Aligns the top of the photo grid with your heading */
             gap: 40px;
         }
 
@@ -20,21 +20,30 @@
             flex: 1;
         }
 
-        .profile-pic {
-            width: 280px;
-            height: auto;
+        .about-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
+            gap: 15px; /* Space between the photos */
             flex-shrink: 0;
+        }
+
+        .profile-pic {
+            width: 180px;       /* Sized so 2 columns fit nicely beside your text */
+            height: 180px;      /* Makes every photo a uniform square */
+            object-fit: cover;  /* Prevents photos from looking stretched or squished */
             border-radius: 12px;
             border: 2px solid #38bdf8;
         }
 
-        /* Stacks them on phones */
-        @media (max-width: 768px) {
+        /* Stacks everything cleanly on smaller screens and phones */
+        @media (max-width: 900px) {
             .about-container {
                 flex-direction: column;
+                align-items: center;
             }
         }
     </style>
+
 </head>
 
 <body>
@@ -72,11 +81,14 @@
                     Lastly, this portfolio is a place for my projects to have a home and a way for me to look back on my engineering journey
                     and the projects I develop along the way.
                 </p>
+            <div class="about-images">
+                <img src="IMG_9531.jpeg" alt="Photo 1" class="profile-pic">
+                <img src="photo2.jpg" alt="Photo 2" class="profile-pic">
+                <img src="photo3.jpg" alt="Photo 3" class="profile-pic">
+                <img src="photo4.jpg" alt="Photo 4" class="profile-pic">
+                <img src="photo5.jpg" alt="Photo 5" class="profile-pic">
+                <img src="photo6.jpg" alt="Photo 6" class="profile-pic">
             </div>
-
-            <img src="IMG_9531.jpeg" alt="Luke Kimmer" class="profile-pic">
-
-        </div>
     </section>
 
     <nav>
