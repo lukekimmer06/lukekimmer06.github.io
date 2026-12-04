@@ -292,3 +292,17 @@ footer {
         padding: 60px 7%;
     }
 }
+
+
+.about-container {
+  display: flex;
+  justify-content: space-between; /* Pushes the text left and image right */
+  align-items: center; /* Vertically centers the image with the text */
+  gap: 40px; /* Adds breathing room between the text and the photo */
+  padding: 20px;
+}
+
+.profile-pic {
+  width: 300px;
+  border-radius: 10px; /* Optional: slightly rounds the corners */
+}
