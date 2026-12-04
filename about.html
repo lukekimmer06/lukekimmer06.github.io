@@ -4,12 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Luke Kimmer | Engineering Portfolio</title>
-
-    <!-- Connects all pages to the same CSS -->
     <link rel="stylesheet" href="style.css">
 
+    <style>
+        .about-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .profile-pic {
+            width: 280px;
+            height: auto;
+            flex-shrink: 0;
+            border-radius: 12px;
+            border: 2px solid #38bdf8;
+        }
+
+        /* Stacks them on phones */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+            }
+        }
+    </style>
 </head>
 
 <body>
