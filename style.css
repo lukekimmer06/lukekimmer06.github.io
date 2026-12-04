@@ -292,21 +292,3 @@ footer {
         padding: 60px 7%;
     }
 }
-
-
-.about-container {
-  display: flex;
-  justify-content: space-between; /* Pushes the text left and image right */
-  align-items: center; /* Vertically centers the image with the text */
-  gap: 40px; /* Adds breathing room between the text and the photo */
-  padding: 20px;
-}
-
-.profile-pic {
-  width: 280px;
-  max-width: 100%;
-  height: auto;
-  flex-shrink: 0; /* Keeps the photo at an exact 280px width without stretching or squishing */
-  border-radius: 12px;
-  border: 2px solid #38bdf8; /* Optional: adds a subtle blue border to match your site theme */
-}
