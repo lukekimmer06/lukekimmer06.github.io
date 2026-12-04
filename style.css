@@ -303,6 +303,10 @@ footer {
 }
 
 .profile-pic {
-  width: 300px;
-  border-radius: 10px; /* Optional: slightly rounds the corners */
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0; /* Keeps the photo at an exact 280px width without stretching or squishing */
+  border-radius: 12px;
+  border: 2px solid #38bdf8; /* Optional: adds a subtle blue border to match your site theme */
 }
