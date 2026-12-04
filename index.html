@@ -1,313 +1,110 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
+    <!-- Sets the character encoding to displays text correctly -->
     <meta charset="UTF-8">
+
+    <!-- Allows it to adjust to different screen sizes -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- At the top of the Wedsite -->
     <title>Luke Kimmer | Engineering Portfolio</title>
 
-    <style>
+    <!-- link for our the settings-->
+    <link rel="stylesheet" href="css/style.css">
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #0b1120;
-            color: #ffffff;
-            line-height: 1.6;
-        }
-
-        /* NAVIGATION */
-
-        header {
-            background: #080d18;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 1px solid #263247;
-        }
-
-        header h2 {
-            color: #38bdf8;
-            letter-spacing: 1px;
-        }
-
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #38bdf8;
-        }
-
-        /* HERO SECTION */
-
-        .hero {
-            min-height: 550px;
-            padding: 120px 10%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            background:
-                radial-gradient(circle at 80% 40%,
-                #153451 0%, #0b1120 50%);
-        }
-
-        .hero h4 {
-            color: #38bdf8;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
-        .hero h1 {
-            font-size: 55px;
-            line-height: 1.2;
-            max-width: 750px;
-            margin-bottom: 20px;
-        }
-
-        .hero h1 span {
-            color: #38bdf8;
-        }
-
-        .hero p {
-            color: #aab7c9;
-            max-width: 600px;
-            font-size: 18px;
-        }
-
-        .button {
-            display: inline-block;
-            width: fit-content;
-            margin-top: 30px;
-            padding: 13px 25px;
-            background: #0284c7;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            transition: 0.3s;
-        }
-
-        .button:hover {
-            background: #0369a1;
-            transform: translateY(-3px);
-        }
-
-        /* GENERAL SECTIONS */
-
-        section {
-            padding: 85px 10%;
-        }
-
-        .section-label {
-            color: #38bdf8;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 13px;
-        }
-
-        section h2 {
-            font-size: 36px;
-            margin: 10px 0 35px;
-        }
-
-        /* PROJECTS */
-
-        .projects {
-            display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-
-        .card {
-            background: #172235;
-            border: 1px solid #2b3b52;
-            padding: 30px;
-            border-radius: 12px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-7px);
-            border-color: #38bdf8;
-        }
-
-        .project-icon {
-            font-size: 35px;
-            margin-bottom: 15px;
-        }
-
-        .card h3 {
-            font-size: 21px;
-            margin-bottom: 15px;
-        }
-
-        .card p {
-            color: #aab7c9;
-            font-size: 14px;
-            margin-bottom: 20px;
-        }
-
-        .tag {
-            display: inline-block;
-            background: #075985;
-            color: #bae6fd;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-        }
-
-        .status {
-            display: inline-block;
-            margin-left: 5px;
-            color: #86efac;
-            font-size: 12px;
-        }
-
-        /* SKILLS */
-
-        .skills {
-            background: #111c2e;
-        }
-
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .skill {
-            padding: 12px 20px;
-            background: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 6px;
-            color: #cbd5e1;
-        }
-
-        /* ABOUT */
-
-        .about p {
-            max-width: 750px;
-            color: #aab7c9;
-            font-size: 17px;
-        }
-
-        /* FOOTER */
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #080d18;
-            color: #64748b;
-            border-top: 1px solid #263247;
-        }
-
-        /* MOBILE */
-
-        @media (max-width: 650px) {
-
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 8px;
-                font-size: 12px;
-            }
-
-            .hero h1 {
-                font-size: 38px;
-            }
-
-            section {
-                padding: 60px 7%;
-            }
-
-        }
-
-    </style>
 
 </head>
 
 <body>
-
-    <!-- NAVIGATION -->
+    <!-- ====================================== -->
+    <!-- NAVIGATION BAR -->
+    <!-- ====================================== -->
 
     <header>
 
+        <!-- Website logo -->
         <h2>LK.</h2>
 
+        <!-- Links that navigate to different website sections -->
         <nav>
-            <a href="#home">Home</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#about">About</a>
+            <a href="home">Home</a>
+            <a href="projects">Projects</a>
+            <a href="code">Code</a>
+            <a href="skills">Skills</a>
+            <a href="about">About</a>
         </nav>
 
     </header>
 
 
-    <!-- HOMEPAGE -->
+    <!-- ====================================== -->
+    <!-- HOMEPAGE / INTRODUCTION -->
+    <!-- ====================================== -->
 
+    <!-- The id="home" allows the Home navigation link to jump here -->
     <div class="hero" id="home">
 
-        <h4>Engineering Portfolio</h4>
+        <!-- Small heading above the main title -->
+        <h4>Engineering & Technology</h4>
 
+        <!-- Main homepage heading -->
         <h1>
             Luke Kimmer
-            <span>Engineering & Technology</span>
+            <span>Engineering Portfoilo</span>
         </h1>
 
+        <!-- Introduction describing the purpose of the portfolio -->
         <p>
-            Exploring engineering through electronics,
-            programming, automation, and hands-on projects.
-
-            This portfolio showcases my projects, technical
-            interests, and continued development as an engineer.
+            The purpose of these wedsite is to have a place to keep all my projects 
+            that is organized and easily accessible. Also I want a way to track my journey with
+            electronics, programming, automation, and hands-on projects. 
         </p>
 
+        <!-- Button that takes visitors to the projects section -->
         <a href="#projects" class="button">
             Explore My Projects →
         </a>
 
+        <a href="code" class="button">
+            Explore My Code →
+        </a>
+
     </div>
 
+    <!-- ====================================== -->
+    <!-- ENGINEERING PROJECTS SECTION -->
+    <!-- ====================================== -->
 
-    <!-- PROJECTS -->
-
+    <!-- The id="projects" connects this section to the Projects navigation link -->
     <section id="projects">
 
+        <!-- Small section label -->
         <div class="section-label">My Work</div>
 
+        <!-- Main section heading -->
         <h2>Featured Projects</h2>
 
+        <!-- Container holding all project cards -->
         <div class="projects">
 
 
-            <!-- PROJECT 1 -->
+            <!-- ====================================== -->
+            <!-- PROJECT 1: TEMPERATURE MONITOR -->
+            <!-- ====================================== -->
 
             <div class="card">
 
+                <!-- Emoji used as the project icon -->
                 <div class="project-icon">🌡️</div>
 
+                <!-- Project title -->
                 <h3>Room Temperature Monitoring System</h3>
 
+                <!-- Description of the project and its purpose -->
                 <p>
                     Developed a temperature monitoring system
                     to measure the temperature inside my room.
@@ -317,22 +114,29 @@
                     readings from my phone.
                 </p>
 
+                <!-- Technology labels -->
                 <span class="tag">Arduino</span>
                 <span class="tag">Sensors</span>
 
+                <!-- Shows that this project is finished -->
                 <div class="status">● Completed</div>
 
             </div>
 
 
-            <!-- PROJECT 2 -->
+            <!-- ====================================== -->
+            <!-- PROJECT 2: ULTRASONIC DISTANCE SENSOR -->
+            <!-- ====================================== -->
 
             <div class="card">
 
+                <!-- Emoji used as the project icon -->
                 <div class="project-icon">📡</div>
 
+                <!-- Project title -->
                 <h3>Ultrasonic Distance Sensor</h3>
 
+                <!-- Description of the project and its purpose -->
                 <p>
                     Designed a distance measurement system
                     using an ultrasonic sensor to detect how
@@ -343,22 +147,29 @@
                     remotely from my phone.
                 </p>
 
+                <!-- Technology labels -->
                 <span class="tag">Arduino</span>
                 <span class="tag">Ultrasonic Sensor</span>
 
+                <!-- Shows that this project is finished -->
                 <div class="status">● Completed</div>
 
             </div>
 
 
-            <!-- PROJECT 3 -->
+            <!-- ====================================== -->
+            <!-- PROJECT 3: RFID IDENTIFICATION SYSTEM -->
+            <!-- ====================================== -->
 
             <div class="card">
 
+                <!-- Emoji used as the project icon -->
                 <div class="project-icon">🔐</div>
 
+                <!-- Project title -->
                 <h3>RFID Identification System</h3>
 
+                <!-- Description of the project and its purpose -->
                 <p>
                     Exploring RFID technology using the
                     ELEGOO UNO R4 WiFi and RFID-RC522 module.
@@ -368,9 +179,11 @@
                     and used to trigger programmed actions.
                 </p>
 
+                <!-- Technology labels -->
                 <span class="tag">RFID</span>
                 <span class="tag">UNO R4 WiFi</span>
 
+                <!-- Shows that this project is still being developed -->
                 <div class="status">● In Progress</div>
 
             </div>
@@ -378,19 +191,36 @@
 
         </div>
 
+        <!-- Button linking to the full projects page -->
+        <a href="projects.html" class="button">
+            View All Projects →
+        </a>
+        <!-- Button linking to the code page-->
+         <a href="code.html" class="button">
+            View All Code Used →
+         </a>
+
     </section>
 
 
-    <!-- SKILLS -->
 
+    <!-- ====================================== -->
+    <!-- SKILLS AND TECHNOLOGIES SECTION -->
+    <!-- ====================================== -->
+
+    <!-- The id="skills" connects this section to the Skills navigation link -->
     <section class="skills" id="skills">
 
+        <!-- Small section label -->
         <div class="section-label">Technical Experience</div>
 
+        <!-- Main section heading -->
         <h2>Skills & Technologies</h2>
 
+        <!-- Container holding all individual skills -->
         <div class="skill-list">
 
+            <!-- Each skill is displayed as an individual label -->
             <div class="skill">Arduino Programming</div>
 
             <div class="skill">Arduino Cloud</div>
@@ -414,14 +244,20 @@
     </section>
 
 
-    <!-- ABOUT -->
+    <!-- ====================================== -->
+    <!-- ABOUT ME SECTION -->
+    <!-- ====================================== -->
 
+    <!-- The id="about" connects this section to the About navigation link -->
     <section class="about" id="about">
 
+        <!-- Small section label -->
         <div class="section-label">About Me</div>
 
+        <!-- Main section heading -->
         <h2>My Engineering Journey</h2>
 
+        <!-- Personal introduction and background -->
         <p>
             I'm Luke Kimmer, and I'm interested in engineering,
             electronics, and technology.
@@ -438,11 +274,19 @@
             and the projects I develop along the way.
         </p>
 
+      <!-- Buttton linking to the about page-->
+         <a href="about.html" class="button">
+            More About Me →
+         </a> 
+
     </section>
 
 
-    <!-- FOOTER -->
+    <!-- ====================================== -->
+    <!-- WEBSITE FOOTER -->
+    <!-- ====================================== -->
 
+    <!-- Displays information at the bottom of the website -->
     <footer>
 
         <p>Luke Kimmer | Engineering Portfolio</p>
@@ -451,6 +295,12 @@
 
     </footer>
 
+<nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="code.html">Code</a>
+    <a href="about.html">About</a>
+</nav>
 
 </body>
 

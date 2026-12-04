@@ -1,0 +1,294 @@
+/*Settings*/
+/* UNIVERSAL SELECTOR */
+/* Applies these settings to every element on the website */
+* {
+    margin: 0;             /* Removes default outside spacing */
+    padding: 0;            /* Removes default inside spacing */
+    box-sizing: border-box; /* Includes padding and borders in element dimensions */
+    scroll-behavior: smooth; /* Makes navigation scrolling smooth */
+}
+
+
+/* GENERAL WEBSITE SETTINGS */
+body {
+    font-family: Arial, sans-serif; /* Font */
+    background: #21315b;            /* Background Color */
+    color: #ffffff;                 /* Text Color */
+    line-height: 1.6;               /* Spacing of Text */
+}
+
+
+/* ====================================== */
+/* NAVIGATION BAR */
+/* ====================================== */
+
+/* Controls the overall navigation bar */
+header {
+    background: #080d18;       /* Background color */
+    padding: 22px 8%;           /* Adds space inside the bar */
+    display: flex;              /* Places logo and navigation links in a row */
+    justify-content: space-between; /* Separates logo and navigation links */
+    align-items: center;        /* Vertically centers navigation contents */
+    position: sticky;           /* Keeps navigation visible while scrolling */
+    top: 0;                     /* Sticks navigation to the top */
+    z-index: 100;               /* Keeps navigation above other content */
+    border-bottom: 1px solid #263247; /* Bottom border */
+}
+
+/* Controls the LK logo in the navigation bar */
+header h2 {
+    color: #38bdf8;       /* Logo Color */
+    letter-spacing: 1px;  /* Adds spacing for letters */
+}
+
+/* Controls the navigation links */
+nav a {
+    color: #cbd5e1;        /* Text color */
+    text-decoration: none; /* Removes underlines from links */
+    margin-left: 25px;      /* Adds spacing */
+    font-size: 14px;        /* Sets link text size */
+}
+
+/* Changes link color when the mouse hovers over it */
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* ====================================== */
+/* HOMEPAGE */
+/* ====================================== */
+
+/* Controls the large introduction section */
+.hero {
+    min-height: 550px; /* Sets min. height of the homepage */
+    padding: 120px 10%; /* Adds spaceing */
+    display: flex; /* Flexible layout */
+    flex-direction: column; /* Stacks content vertically */
+    justify-content: center; /* Vertically centers content */
+
+    /* Creates a radial gradient background */
+    background:
+        radial-gradient(circle at 80% 40%,
+        #153451 0%, #0b1120 50%);
+}
+
+/* Controls the small Engineering Portfolio heading */
+.hero h4 {
+    color: #38bdf8;       /* Text color */
+    letter-spacing: 3px;  /* Spreads out the letters */
+    text-transform: uppercase; /* Converts text to uppercase */
+    margin-bottom: 15px;  /* Adds space below heading */
+}
+
+/* Controls the main Luke Kimmer heading */
+.hero h1 {
+    font-size: 55px;  /* Heading size */
+    line-height: 1.2; /* Controls spacing between heading lines */
+    max-width: 750px; /* Prevents heading from becoming too wide */
+    margin-bottom: 20px; /* Adds space below heading */
+}
+
+/* Makes the highlighted heading text light blue */
+.hero h1 span {
+    color: #38bdf8;
+}
+
+/* Controls the introduction paragraph */
+.hero p {
+    color: #aab7c9;   /* Text color */
+    max-width: 600px; /* Paragraph width */
+    font-size: 18px;  /* Font size */
+}
+
+/* Controls the Explore My Projects button */
+.button {
+    display: inline-block; /* Allows button dimensions and spacing */
+    width: fit-content;    /* Makes button fit its text */
+    margin-top: 30px;      /* Adds space above button */
+    padding: 13px 25px;    /* Adds space inside button */
+    background: #0284c7;   /* Sets button background */
+    color: white;          /* Sets button text color */
+    text-decoration: none; /* Removes link underline */
+    border-radius: 6px;    /* Rounds button corners */
+    transition: 0.3s;      /* Makes hover changes smoother */
+}
+
+/* Changes button appearance when hovered over */
+.button:hover {
+    background: #0369a1; /* Darkens button background */
+    transform: translateY(-3px); /* Moves button slightly upward */
+}
+
+
+/* ====================================== */
+/* GENERAL WEBSITE SECTIONS */
+/* ====================================== */
+
+/* Applies consistent spacing to all main sections */
+section {
+    padding: 85px 10%; /* Top/bottom spacing and left/right spacing */
+}
+
+/* Controls the small blue labels above section headings */
+.section-label {
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+/* Controls the main headings inside sections */
+section h2 {
+    font-size: 36px;
+    margin: 10px 0 35px; /* Top, left/right, and bottom spacing */
+}
+
+
+/* ====================================== */
+/* PROJECT CARDS */
+/* ====================================== */
+
+/* Creates the grid layout for the project cards */
+.projects {
+    display: grid;
+
+    /* Automatically adjusts the number of columns */
+    /* Each card will be at least 280px wide */
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px; /* Adds spacing between project cards */
+}
+
+/* Controls the appearance of individual project cards */
+.card {
+    background: #172235;
+    border: 1px solid #2b3b52;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* Adds an effect when the mouse hovers over a project card */
+.card:hover {
+    transform: translateY(-7px); /* Moves card upward */
+    border-color: #38bdf8;       /* Changes border to light blue */
+}
+
+/* Controls the size and spacing of project icons */
+.project-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* Controls project titles */
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Controls project descriptions */
+.card p {
+    color: #aab7c9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Controls the small technology labels on project cards */
+.tag {
+    display: inline-block;
+    background: #075985;
+    color: #bae6fd;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Controls the Completed and In Progress labels */
+.status {
+    display: inline-block;
+    margin-left: 5px;
+    color: #86efac;
+    font-size: 12px;
+}
+
+/* ====================================== */
+/* SKILLS SECTION */
+/* ====================================== */
+
+/* Changes the background of the entire skills section */
+.skills {
+    background: #111c2e;
+}
+
+/* Controls the layout of the individual skill labels */
+.skill-list {
+    display: flex;    /* Places skills next to each other */
+    flex-wrap: wrap;  /* Moves skills to another row when needed */
+    gap: 15px;        /* Adds spacing between skills */
+}
+
+ /* Controls the appearance of each individual skill */
+.skill {
+    padding: 12px 20px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #cbd5e1;
+}
+
+/* ====================================== */
+/* ABOUT SECTION */
+/* ====================================== */
+
+/* Controls the About Me paragraph */
+.about p {
+    max-width: 750px;
+    color: #aab7c9;
+    font-size: 17px;
+}
+
+/* ====================================== */
+/* FOOTER */
+/* ====================================== */
+
+/* Controls the bottom section of the website */
+footer {
+    text-align: center; /* Centers footer text */
+    padding: 30px;
+    background: #080d18;
+    color: #64748b;
+    border-top: 1px solid #263247;
+}
+
+
+/* ====================================== */
+/* MOBILE RESPONSIVE SETTINGS */
+/* ====================================== */
+
+/* These settings activate when the screen is 650px wide or smaller */
+@media (max-width: 650px) {
+
+    /* Stacks the logo and navigation links vertically */
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Adjusts navigation link spacing and size */
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    /* Makes the homepage heading smaller on mobile devices */
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    /* Reduces section spacing on smaller screens */
+    section {
+        padding: 60px 7%;
+    }
+}
